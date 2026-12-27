@@ -437,3 +437,7 @@ Built by **Matt Macosko ([@nicedreamzapp](https://github.com/nicedreamzapp))** u
 ⭐ Star this if it helped you | 🐛 [Open an issue](../../issues) if something's broken | 🍴 Fork it and make it yours
 
 <img src="https://raw.githubusercontent.com/nicedreamzapp/claude-screen-to-phone/628815357c4f5bf1bca9622dd10c57bb83ef2d4e/assets/readme/s07-rule.svg" width="100%" alt="">
+
+---
+
+**More from me:** [Claude Code Local](https://github.com/nicedreamzapp/claude-code-local), Claude Code on your own computer when your usage runs out · [MLX models on Hugging Face](https://huggingface.co/divinetribe) · [all my projects](https://github.com/nicedreamzapp)
